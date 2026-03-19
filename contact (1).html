@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | 172430 - ali sawalha</title>
+    <meta name="description" content="Contact Ali Sawalha.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation & Profile -->
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <div class="profile-image-wrapper">
+                    <img src="Screenshot_2026-03-13_23-33-02.png" alt="Ali Sawalha" class="profile-photo"
+                        id="profileImage">
+                </div>
+                <h1>Ali Sawalha</h1>
+                <p class="subtitle">Cybersecurity Major</p>
+                <p class="academic-level">Third Year</p>
+                <a href="mailto:amsawalha23@cit.just.edu.jo" class="btn primary-btn btn-full">Email Me</a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="index.html"><span class="nav-icon">_</span> Home</a></li>
+                    <li><a href="contact.html" class="active"><span class="nav-icon">_</span> Contact Me</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <p>SID: 172430</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h2>// Secure_Connection</h2>
+            </header>
+
+            <div class="content-grid">
+                <section class="card form-card full-width">
+                    <h3>> Initialize_Contact_Protocol</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email address">
+                            </div>
+
+                            <div class="form-group full-width-input">
+                                <label for="country">Country</label>
+                                <select id="country" name="country">
+                                    <option value="">Select your country</option>
+                                    <option value="Jordan">Jordan</option>
+                                    <option value="USA">United States</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="Canada">Canada</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group full-width-input">
+                                <label for="comments">Encrypted Message (Comments)</label>
+                                <textarea id="comments" name="comments" rows="5"
+                                    placeholder="Your message..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn primary-btn submit-btn">Execute Submit</button>
+                    </form>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
